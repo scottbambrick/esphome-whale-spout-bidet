@@ -48,6 +48,7 @@ esphome:
   devices:
     - id: bidet_seat
       name: Bidet Seat
+      relation: via  # a separate device this one controls (needs ESPHome 2026.11 or newer)
 
 esp32:
   board: esp32dev

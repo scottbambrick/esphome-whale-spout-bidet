@@ -57,7 +57,7 @@ jobs:
       fail-fast: false
       matrix:
         esphome:
-          - "esphome==2026.10.1"  # known good
+          - "esphome==2026.12.2"  # known good
           - "esphome"  # the newest release
     steps:
       - uses: actions/checkout@v5
